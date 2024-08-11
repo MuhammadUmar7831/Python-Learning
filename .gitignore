@@ -1,2 +1,5 @@
 clutter
 pdfs
+*.ipynb
+config.bat
+node_modules
